@@ -1,23 +1,35 @@
+import { isHTMLElement } from '../is-html-element';
+
 /**
- * Determines whether a given HTML element is an input that supports text selection.
+ * Verifies whether a given element is an HTML input element that supports text selection, with support for cross-realm environments.
  *
- * This utility performs a type guard check to verify if the element is an instance
- * of `HTMLInputElement` and explicitly contains the `select` method. This is
- * particularly useful before calling `element.select()` to avoid runtime errors
- * on input types that do not support selection (e.g., `type="date"` in some browsers).
+ * This utility acts as a type guard that narrows a generic `Element` reference to `HTMLInputElement`.
+ * It first confirms that the node is a genuine HTML element across window and iframe boundaries, verifies
+ * that its uppercase `tagName` matches `"INPUT"`, and checks that its `type` property belongs to the set of
+ * selectable input types (`"text"`, `"search"`, `"url"`, `"tel"`, `"password"`, `"email"`, and `"number"`)—excluding
+ * non-text controls such as `"checkbox"`, `"radio"`, `"file"`, `"date"`, or `"color"` inputs.
  *
  * @example
  * ```ts
- * const input = document.querySelector<HTMLElement>("input");
+ * const input = document.querySelector("#username-input");
  *
- * // Check if the element supports text selection before highlighting content.
+ * // Safely verify if a target element is a selectable HTMLInputElement.
  * if (input && isSelectableInput(input)) {
+ *   // Safe to invoke text selection methods on the narrowed HTMLInputElement.
  *   input.select();
  * }
  * ```
  */
-export const isSelectableInput = (element: HTMLElement) => {
-  // Verify that the provided `element` is an `HTMLInputElement` instance and supports the native `select` method.
-  // This guards against invoking text selection on unsupported input types (such as date or color inputs).
-  return element instanceof HTMLInputElement && 'select' in element;
+export const isSelectableInput = (element: Element): element is HTMLInputElement => {
+  // Confirm that the `element` is a genuine cross-realm `HTMLElement` instance before verifying
+  // its uppercase `tagName` equals `"INPUT"` and checking its normalized `type` property against
+  // the allowlist of text-selectable input types (`"text"`, `"search"`, `"url"`, `"tel"`, `"password"`, `"email"`, `"number"`).
+  // Casting `element` to `HTMLInputElement` after the `tagName` check grants safe access to `type`
+  // while excluding non-selectable controls (such as `"checkbox"`, `"radio"`, `"date"`, or `"color"`) and
+  // narrowing the TypeScript type to `HTMLInputElement`.
+  return (
+    isHTMLElement(element) &&
+    element.tagName === 'INPUT' &&
+    ['text', 'search', 'url', 'tel', 'password', 'email', 'number'].includes((element as HTMLInputElement).type)
+  );
 };
