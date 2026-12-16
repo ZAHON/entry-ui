@@ -25,6 +25,10 @@
       "types": "./dist/array/exclude-from-array/index.d.ts",
       "import": "./dist/array/exclude-from-array/index.js"
     },
+    "./reverse-array": {
+      "types": "./dist/array/reverse-array/index.d.ts",
+      "import": "./dist/array/reverse-array/index.js"
+    },
     "./wrap-array": {
       "types": "./dist/array/wrap-array/index.d.ts",
       "import": "./dist/array/wrap-array/index.js"

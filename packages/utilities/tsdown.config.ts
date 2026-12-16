@@ -9,6 +9,7 @@ export default defineConfig({
 
     // array
     'src/array/exclude-from-array/index.ts',
+    'src/array/reverse-array/index.ts',
     'src/array/wrap-array/index.ts',
 
     // common
