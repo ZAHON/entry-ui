@@ -1,4 +1,5 @@
 export * from './add-event-listener';
+export * from './contains';
 export * from './copy-to-clipboard';
 export * from './focus-element';
 export * from './focus-first-element';

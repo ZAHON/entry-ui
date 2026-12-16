@@ -49,6 +49,10 @@
       "types": "./dist/dom/add-event-listener/index.d.ts",
       "import": "./dist/dom/add-event-listener/index.js"
     },
+    "./contains": {
+      "types": "./dist/dom/contains/index.d.ts",
+      "import": "./dist/dom/contains/index.js"
+    },
     "./copy-to-clipboard": {
       "types": "./dist/dom/copy-to-clipboard/index.d.ts",
       "import": "./dist/dom/copy-to-clipboard/index.js"
