@@ -29,6 +29,7 @@ export default defineConfig({
     'src/dom/is-html-element/index.ts',
     'src/dom/is-overflow-element/index.ts',
     'src/dom/is-selectable-input/index.ts',
+    'src/dom/is-shadow-root/index.ts',
 
     // number
     'src/number/clamp/index.ts',

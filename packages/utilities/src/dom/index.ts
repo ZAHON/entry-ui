@@ -9,3 +9,4 @@ export * from './has-window';
 export * from './is-html-element';
 export * from './is-overflow-element';
 export * from './is-selectable-input';
+export * from './is-shadow-root';

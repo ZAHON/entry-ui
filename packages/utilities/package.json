@@ -89,6 +89,10 @@
       "types": "./dist/dom/is-selectable-input/index.d.ts",
       "import": "./dist/dom/is-selectable-input/index.js"
     },
+    "./is-shadow-root": {
+      "types": "./dist/dom/is-shadow-root/index.d.ts",
+      "import": "./dist/dom/is-shadow-root/index.js"
+    },
     "./clamp": {
       "types": "./dist/number/clamp/index.d.ts",
       "import": "./dist/number/clamp/index.js"
