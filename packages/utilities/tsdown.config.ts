@@ -8,6 +8,7 @@ export default defineConfig({
     'src/index.ts',
 
     // array
+    'src/array/exclude-from-array/index.ts',
     'src/array/wrap-array/index.ts',
 
     // common

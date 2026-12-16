@@ -21,6 +21,10 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./exclude-from-array": {
+      "types": "./dist/array/exclude-from-array/index.d.ts",
+      "import": "./dist/array/exclude-from-array/index.js"
+    },
     "./wrap-array": {
       "types": "./dist/array/wrap-array/index.d.ts",
       "import": "./dist/array/wrap-array/index.js"
