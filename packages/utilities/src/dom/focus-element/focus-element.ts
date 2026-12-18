@@ -25,7 +25,7 @@ import { isSelectableInput } from '../is-selectable-input';
  * ```
  */
 export const focusElement = (params: FocusElementParams) => {
-  const { element, focusVisible = false, preventScroll = false, select = false } = params;
+  const { element, focusVisible, preventScroll = false, select = false } = params;
 
   // Verify that the target element supports the native `focus` method before proceeding.
   // Guards against potential runtime errors if a non-focusable object or invalid DOM node is provided.

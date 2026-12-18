@@ -14,11 +14,11 @@ export interface FocusElementParams {
 
   /**
    * Whether the focus indicator (e.g., focus ring) should be visible.
-   * This mimics the behavior of the `:focus-visible` CSS pseudo-class,
-   * ensuring the element appears focused to the user, typically used for
-   * keyboard navigation consistency.
+   * When omitted, the browser decides (usually based on the last input
+   * modality, like `:focus-visible` does for native focus).
+   * Pass `true` to force it, or `false` to force it hidden.
    *
-   * @default false
+   * @default undefined
    */
   focusVisible?: boolean | undefined;
 
