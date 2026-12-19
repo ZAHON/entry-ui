@@ -44,25 +44,25 @@ describe('focusElement', () => {
   it('should call focus with preventScroll defaulting to false', () => {
     focusElement({ element });
 
-    expect(element.focus).toHaveBeenCalledWith({ focusVisible: false, preventScroll: false });
+    expect(element.focus).toHaveBeenCalledWith({ focusVisible: undefined, preventScroll: false });
   });
 
   it('should call focus with preventScroll set to true when provided', () => {
     focusElement({ element, preventScroll: true });
 
-    expect(element.focus).toHaveBeenCalledWith({ focusVisible: false, preventScroll: true });
+    expect(element.focus).toHaveBeenCalledWith({ focusVisible: undefined, preventScroll: true });
   });
 
   it('should call focus with preventScroll set to false when explicitly passed as false', () => {
     focusElement({ element, preventScroll: false });
 
-    expect(element.focus).toHaveBeenCalledWith({ focusVisible: false, preventScroll: false });
+    expect(element.focus).toHaveBeenCalledWith({ focusVisible: undefined, preventScroll: false });
   });
 
-  it('should call focus with focusVisible defaulting to false', () => {
+  it('should call focus with focusVisible defaulting to undefined', () => {
     focusElement({ element });
 
-    expect(element.focus).toHaveBeenCalledWith({ focusVisible: false, preventScroll: false });
+    expect(element.focus).toHaveBeenCalledWith({ focusVisible: undefined, preventScroll: false });
   });
 
   it('should call focus with focusVisible set to true when provided', () => {
