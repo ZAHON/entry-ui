@@ -147,14 +147,14 @@ describe('focusFirstElement', () => {
     expect(spy).toHaveBeenCalledWith(expect.objectContaining({ focusVisible: true }));
   });
 
-  it('should forward focusVisible: false by default', () => {
+  it('should forward focusVisible: undefined by default', () => {
     elementB.focus();
 
     const spy = vi.spyOn(elementA, 'focus');
 
     focusFirstElement({ candidates: [elementA] });
 
-    expect(spy).toHaveBeenCalledWith(expect.objectContaining({ focusVisible: false }));
+    expect(spy).toHaveBeenCalledWith(expect.objectContaining({ focusVisible: undefined }));
   });
 
   it('should forward both focusVisible and preventScroll when both are true', () => {
