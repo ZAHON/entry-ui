@@ -24,7 +24,7 @@ import { focusElement } from '../focus-element';
  * ```
  */
 export const focusFirstElement = (params: FocusFirstElementParams) => {
-  const { candidates, focusVisible = false, preventScroll = false, select = false } = params;
+  const { candidates, focusVisible, preventScroll = false, select = false } = params;
 
   // Extract and cache the total length of the `candidates` array.
   // Avoids repeated length evaluations during loop iterations and enables early guard checking.
