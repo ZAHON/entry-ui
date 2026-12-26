@@ -1,4 +1,4 @@
-import { getComputedStyle } from '../get-computed-style';
+import { getComputedStyle } from '@/style/get-computed-style';
 
 /**
  * Calculates the content-box width of a specified DOM element in pixels.
