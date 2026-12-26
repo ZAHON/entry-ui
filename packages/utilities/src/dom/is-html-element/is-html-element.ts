@@ -1,5 +1,5 @@
-import { hasWindow } from '../has-window';
-import { getWindow } from '../get-window';
+import { hasWindow } from '@/dom/has-window';
+import { getWindow } from '@/dom/get-window';
 
 /**
  * Verifies whether a given value is a valid HTML element, with support for cross-realm environments.
