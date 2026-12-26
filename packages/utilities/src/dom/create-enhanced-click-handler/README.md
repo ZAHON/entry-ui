@@ -2,7 +2,7 @@
 
 Creates an isolated, stateful enhanced click handler instance.
 
-[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/create-enhanced-click-handler)
+[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/dom/create-enhanced-click-handler)
 [![Issue](https://img.shields.io/badge/Report-Issue-red?logo=github)](https://github.com/ZAHON/entry-ui/issues/new?title=[Entry%20UI%20Utilities%20createEnhancedClickHandler]%20Issue)
 
 ## Import
