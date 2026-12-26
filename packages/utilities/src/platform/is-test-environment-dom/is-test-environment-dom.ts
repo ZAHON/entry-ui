@@ -1,4 +1,4 @@
-import { getUserAgent } from '../get-user-agent';
+import { getUserAgent } from '@/platform/get-user-agent';
 
 /**
  * Determines whether the current environment is a simulated test DOM (e.g., JSDOM or Happy DOM).
