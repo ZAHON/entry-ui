@@ -2,7 +2,7 @@ import type {
   CreateAnimationsFinishedParams,
   CreateAnimationsFinishedReturnValue,
 } from './create-animations-finished.types';
-import { createAnimationFrame } from '../../scheduling/create-animation-frame';
+import { createAnimationFrame } from '@/scheduling/create-animation-frame';
 import { flushBeforePaint } from './_internal/flush-before-paint';
 
 /**
