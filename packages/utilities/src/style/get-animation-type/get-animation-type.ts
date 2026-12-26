@@ -1,5 +1,5 @@
 import type { GetAnimationTypeParams } from './get-animation-type.types';
-import { getComputedStyle } from '../get-computed-style';
+import { getComputedStyle } from '@/style/get-computed-style';
 import { hasNamedAnimation } from './_internal/has-named-animation';
 import { hasNonZeroDuration } from './_internal/has-non-zero-duration';
 
