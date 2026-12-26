@@ -2,7 +2,7 @@
 
 Calculates the natural height of an element that is otherwise hidden from the layout.
 
-[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/get-hidden-element-height)
+[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/style/get-hidden-element-height)
 [![Issue](https://img.shields.io/badge/Report-Issue-red?logo=github)](https://github.com/ZAHON/entry-ui/issues/new?title=[Entry%20UI%20Utilities%20getHiddenElementHeight]%20Issue)
 
 ## Import
