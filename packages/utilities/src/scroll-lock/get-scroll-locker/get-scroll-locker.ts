@@ -1,6 +1,6 @@
 import type { GetScrollLockerReturnValue } from './get-scroll-locker.types';
-import { createTimeout } from '../../scheduling/create-timeout';
-import { isIos } from '../../platform/is-ios';
+import { createTimeout } from '@/scheduling/create-timeout';
+import { isIos } from '@/platform/is-ios';
 import { isViewportScrollLocked } from '../_internal/is-viewport-scroll-locked';
 import { hasInsetScrollbars } from '../_internal/has-inset-scrollbars';
 import { preventScrollOverlayScrollbars } from '../_internal/prevent-scroll-overlay-scrollbars';
