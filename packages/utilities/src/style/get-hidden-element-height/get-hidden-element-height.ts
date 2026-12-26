@@ -1,4 +1,4 @@
-import { getCssDimensions } from '../get-css-dimensions';
+import { getCssDimensions } from '@/style/get-css-dimensions';
 import { getMeasurableAncestorWidth } from './_internal/get-measurable-ancestor-width';
 import { isolateClonedElement } from './_internal/isolate-cloned-element';
 
