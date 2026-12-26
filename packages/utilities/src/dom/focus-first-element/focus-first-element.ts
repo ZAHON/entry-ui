@@ -1,7 +1,7 @@
 import type { FocusFirstElementParams } from './focus-first-element.types';
-import { getDocument } from '../get-document';
-import { getActiveElement } from '../get-active-element';
-import { focusElement } from '../focus-element';
+import { getDocument } from '@/dom/get-document';
+import { getActiveElement } from '@/dom/get-active-element';
+import { focusElement } from '@/dom/focus-element';
 
 /**
  * Attempts to focus the first available element from a list of candidates.
