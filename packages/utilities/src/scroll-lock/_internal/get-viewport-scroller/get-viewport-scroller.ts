@@ -1,5 +1,5 @@
 import type { GetViewportScrollerParams } from './get-viewport-scroller.types';
-import { isOverflowElement } from '../../../dom/is-overflow-element';
+import { isOverflowElement } from '@/dom/is-overflow-element';
 
 /**
  * An internal utility that resolves and returns the active element responsible for scrolling the document viewport.
