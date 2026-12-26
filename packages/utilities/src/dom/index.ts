@@ -1,6 +1,7 @@
 export * from './add-event-listener';
 export * from './contains';
 export * from './copy-to-clipboard';
+export * from './create-enhanced-click-handler';
 export * from './focus-element';
 export * from './focus-first-element';
 export * from './get-active-element';

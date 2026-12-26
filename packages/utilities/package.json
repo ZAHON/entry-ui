@@ -57,6 +57,10 @@
       "types": "./dist/dom/copy-to-clipboard/index.d.ts",
       "import": "./dist/dom/copy-to-clipboard/index.js"
     },
+    "./create-enhanced-click-handler": {
+      "types": "./dist/dom/create-enhanced-click-handler/index.d.ts",
+      "import": "./dist/dom/create-enhanced-click-handler/index.js"
+    },
     "./focus-element": {
       "types": "./dist/dom/focus-element/index.d.ts",
       "import": "./dist/dom/focus-element/index.js"

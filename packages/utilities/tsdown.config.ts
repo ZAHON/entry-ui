@@ -21,6 +21,7 @@ export default defineConfig({
     'src/dom/add-event-listener/index.ts',
     'src/dom/contains/index.ts',
     'src/dom/copy-to-clipboard/index.ts',
+    'src/dom/create-enhanced-click-handler/index.ts',
     'src/dom/focus-element/index.ts',
     'src/dom/focus-first-element/index.ts',
     'src/dom/get-active-element/index.ts',
