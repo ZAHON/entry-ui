@@ -2,7 +2,7 @@
 
 Determines whether the current environment is a simulated test DOM (e.g., JSDOM or Happy DOM).
 
-[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/is-test-environment-dom)
+[![Source](https://img.shields.io/badge/Source-GitHub-gray?logo=github)](https://github.com/ZAHON/entry-ui/tree/main/packages/utilities/src/platform/is-test-environment-dom)
 [![Issue](https://img.shields.io/badge/Report-Issue-red?logo=github)](https://github.com/ZAHON/entry-ui/issues/new?title=[Entry%20UI%20Utilities%20isTestEnvironmentDOM]%20Issue)
 
 ## Import
