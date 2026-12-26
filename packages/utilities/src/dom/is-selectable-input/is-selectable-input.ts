@@ -1,4 +1,5 @@
 import { isHTMLElement } from '@/dom/is-html-element';
+import { SELECTABLE_INPUT_TYPES } from './_internal/selectable-input-types';
 
 /**
  * Verifies whether a given element is an HTML input element that supports text selection, with support for cross-realm environments.
@@ -30,6 +31,6 @@ export const isSelectableInput = (element: Element): element is HTMLInputElement
   return (
     isHTMLElement(element) &&
     element.tagName === 'INPUT' &&
-    ['text', 'search', 'url', 'tel', 'password', 'email', 'number'].includes((element as HTMLInputElement).type)
+    (SELECTABLE_INPUT_TYPES as readonly string[]).includes((element as HTMLInputElement).type)
   );
 };
