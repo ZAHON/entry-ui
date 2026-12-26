@@ -1,4 +1,4 @@
-import { isHTMLElement } from '../is-html-element';
+import { isHTMLElement } from '@/dom/is-html-element';
 
 /**
  * Verifies whether a given element is an HTML input element that supports text selection, with support for cross-realm environments.
