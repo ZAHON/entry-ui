@@ -1,4 +1,4 @@
-import { getPlatform } from '../get-platform';
+import { getPlatform } from '@/platform/get-platform';
 
 /**
  * Verifies whether the current device is running on the iOS or iPadOS platform.
