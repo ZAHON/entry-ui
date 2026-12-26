@@ -1,5 +1,5 @@
 import type { ContainsParams } from './contains.types';
-import { isShadowRoot } from '../is-shadow-root';
+import { isShadowRoot } from '@/dom/is-shadow-root';
 
 /**
  * Determines whether a parent element contains a target child element, including across Shadow DOM boundaries.
