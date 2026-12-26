@@ -1,6 +1,6 @@
 import type { GetCssDimensionsReturnValue } from './get-css-dimensions.types';
-import { getComputedStyle } from '../get-computed-style';
-import { isHTMLElement } from '../../dom/is-html-element';
+import { getComputedStyle } from '@/style/get-computed-style';
+import { isHTMLElement } from '@/dom/is-html-element';
 
 /**
  * Calculates the reconciled spatial dimensions of a target DOM element.
