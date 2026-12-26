@@ -1,4 +1,4 @@
-import { getContentBoxWidth } from '../../../get-content-box-width';
+import { getContentBoxWidth } from '@/style/get-content-box-width';
 
 /**
  * An internal utility that resolves a valid measurable width by inspecting the element's content-box width or walking up its ancestor chain.
