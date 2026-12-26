@@ -1,7 +1,7 @@
 import type { FocusElementParams } from './focus-element.types';
-import { getDocument } from '../get-document';
-import { getActiveElement } from '../get-active-element';
-import { isSelectableInput } from '../is-selectable-input';
+import { getDocument } from '@/dom/get-document';
+import { getActiveElement } from '@/dom/get-active-element';
+import { isSelectableInput } from '@/dom/is-selectable-input';
 
 /**
  * Programmatically manages focus for a given DOM element with extended configuration.
